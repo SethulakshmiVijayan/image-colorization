@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Large generated files (see README for how to get the model)
+*.h5
+*.keras
+
+# Downloaded training images (large, regenerate with download_images.py)
+images/
+
+# Output test images
+output_comparison.jpg
+output_colorized.jpg
