@@ -17,7 +17,6 @@ Thumbs.db
 
 # Large generated files (see README for how to get the model)
 *.h5
-*.keras
 
 # Downloaded training images (large, regenerate with download_images.py)
 images/
